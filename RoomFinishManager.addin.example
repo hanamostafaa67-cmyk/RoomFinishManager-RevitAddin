@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Copy this file to:
+  %AppData%\Autodesk\Revit\Addins\2025\RoomFinishManager.addin
+
+  Important:
+  Update BOTH Assembly paths below so they point to RoomFinishManager.dll on your machine.
+-->
+<RevitAddIns>
+  <AddIn Type="Application">
+    <Name>RoomFinish Manager Ribbon</Name>
+    <Assembly>C:\Your\Path\RoomFinishManager\RoomFinishManager\bin\Debug\net8.0-windows\RoomFinishManager.dll</Assembly>
+    <AddInId>{3F5A43B1-5152-4E37-9F08-9873E62AAB01}</AddInId>
+    <FullClassName>RoomFinishManager.App</FullClassName>
+    <VendorId>NGU</VendorId>
+    <VendorDescription>NGU Tools</VendorDescription>
+  </AddIn>
+
+  <AddIn Type="Command">
+    <Name>RoomFinish Manager</Name>
+    <Assembly>C:\Your\Path\RoomFinishManager\RoomFinishManager\bin\Debug\net8.0-windows\RoomFinishManager.dll</Assembly>
+    <AddInId>{E74F67A8-B33D-43F0-9302-860746A04A6D}</AddInId>
+    <FullClassName>RoomFinishManager.Commands.RoomFinishCommand</FullClassName>
+    <VendorId>NGU</VendorId>
+    <VendorDescription>NGU Tools</VendorDescription>
+  </AddIn>
+</RevitAddIns>
